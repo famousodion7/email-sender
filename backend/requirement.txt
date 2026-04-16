@@ -1,0 +1,4 @@
+lask
+flask-cors
+python-dotenv
+gunicorn
